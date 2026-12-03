@@ -1,48 +1,44 @@
-# 💼 Portafolio Personal
+# Portafolio personal — Alejandro Camacho Becerra
 
-Bienvenido a mi portafolio web. Este proyecto fue desarrollado como parte de mi formación en desarrollo web y tiene como objetivo presentar mis habilidades, tecnologías y proyectos en una página moderna, responsive y de fácil navegación.
+Portafolio web para presentar mi perfil como desarrollador junior en formación, mis conocimientos técnicos, proyectos académicos y formación.
 
-## 👤 Autor
+## 🌐 Sitio publicado
 
-**Alejandro Camacho**
+[Ver portafolio](https://alejocamacho1210.github.io/Portafolio_pagina-web/)
 
----
+## Contenido
 
-## 🌐 Portafolio web
+- Presentación y perfil profesional.
+- Tecnologías organizadas por áreas: lenguajes, backend, bases de datos, desarrollo web, automatización y herramientas.
+- Proyectos destacados de Java/Spring Boot, MySQL, n8n y desarrollo web.
+- Formación académica e idiomas.
+- Información de contacto.
 
-Puedes visitar el sitio aquí:
+## Tecnologías del sitio
 
-👉 https://alejocamacho1210.github.io/Portafolio_pagina-web/
-
-## 📌 Características
-
-- Diseño responsive para móviles, tablets y escritorio.
-- Estructura HTML semántica.
-- Interfaz moderna y agradable con un diseño visual renovado.
-- Diseño sin fotografía de perfil.
-- Animaciones con JavaScript.
-- Navegación fluida entre secciones.
-- Efectos visuales y transiciones para mejorar la experiencia de usuario.
-- Diseño adaptado para mantener una buena presentación en diferentes tamaños de pantalla.
-
-## 🛠️ Tecnologías utilizadas
-
-- HTML5
-- CSS3
+- HTML5 semántico
+- CSS3 y diseño responsive
 - JavaScript
-- Git
-- GitHub
+- Google Fonts
+- Git y GitHub
 - GitHub Pages
 
-## 📁 Estructura del proyecto
+## Estructura
 
 ```text
-Portafolio/
+Portafolio_pagina-web/
 ├── css/
 │   └── style.css
-├── images/
 ├── js/
 │   └── main.js
 ├── index.html
 └── README.md
 ```
+
+## Ejecución local
+
+Clona el repositorio y abre `index.html` en el navegador. No requiere instalación de dependencias ni proceso de compilación.
+
+---
+
+Desarrollado por **Alejandro Camacho Becerra**.
