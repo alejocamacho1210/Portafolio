@@ -491,3 +491,8 @@ main, section, .container, .hero-inner, .two-col { min-width: 0; }
 .contact-list .contact-phone > .contact-item-text { display: block !important; width: 100% !important; min-width: 0 !important; height: auto !important; padding: 0 !important; margin: 0 !important; background: transparent !important; border: 0 !important; overflow: visible; }
 .contact-list .contact-phone .contact-item-text small { display: block; margin-bottom: 0.25rem; }
 .contact-list .contact-phone .phone-number { display: block; width: 100%; margin: 0; padding: 0; color: #d9deef; font: inherit; font-size: clamp(0.82rem, 3.5vw, 0.95rem); line-height: 1.5; letter-spacing: 0; white-space: nowrap !important; word-break: keep-all !important; overflow-wrap: normal !important; }
+
+
+/* Teléfono: texto directo, sin spans anidados que puedan comprimir los dígitos */
+.contact-list a.contact-phone { display: flex !important; flex-direction: row !important; align-items: center !important; gap: 0.7rem !important; white-space: nowrap !important; overflow: visible !important; }
+.contact-list a.contact-phone > span { display: inline-flex !important; flex: 0 0 40px !important; width: 40px !important; min-width: 40px !important; height: 40px !important; align-items: center !important; justify-content: center !important; }
