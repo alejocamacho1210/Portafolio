@@ -3,123 +3,242 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portafolio de Alejandro Camacho Becerra - Desarrollador de Software" />
-    <title>Alejandro Camacho | Dev</title>
+    <meta name="description" content="Portafolio de Alejandro Camacho Becerra. Desarrollador junior en formación, con enfoque en Java, Spring Boot, MySQL y desarrollo de software." />
+    <meta name="theme-color" content="#080b16" />
+    <title>Alejandro Camacho Becerra | Desarrollador Junior</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
   <body>
-
     <header class="navbar">
       <div class="container nav-inner">
-        <a href="#hero" class="logo">AC<span>.</span></a>
-        <nav>
+        <a href="#hero" class="logo" aria-label="Inicio">AC<span>.</span></a>
+        <nav aria-label="Navegación principal">
           <ul class="nav-links" id="navLinks">
             <li><a href="#sobre-mi">Sobre mí</a></li>
-            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#habilidades">Tecnologías</a></li>
             <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#formacion">Formación</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
-        <button class="hamburger" id="hamburger" aria-label="Menú">
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
           <span></span><span></span><span></span>
         </button>
       </div>
     </header>
 
-    <section id="hero" class="hero">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <p class="greeting">Hola, soy</p>
-          <h1>Alejandro <span>Camacho</span> Becerra</h1>
-          <p class="role">Estudiante de Desarrollo de Software</p>
-          <p class="desc">Apasionado por construir experiencias web limpias, funcionales y bien estructuradas.</p>
-          <div class="hero-btns">
-            <a href="#proyectos" class="btn primary">Ver proyectos</a>
-            <a href="#contacto" class="btn outline">Contáctame</a>
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="greeting">Desarrollador de software en formación</p>
+            <h1>Alejandro <span>Camacho</span> Becerra</h1>
+            <p class="role">Java · Spring Boot · MySQL · Desarrollo Backend</p>
+            <p class="desc">Construyo soluciones de software a través de proyectos académicos, aplicando lógica de programación, desarrollo de APIs y gestión de bases de datos. Me interesa aprender, mejorar y crear código organizado y mantenible.</p>
+            <div class="hero-btns">
+              <a href="#proyectos" class="btn primary">Explorar proyectos <span aria-hidden="true">↗</span></a>
+              <a href="#contacto" class="btn outline">Contactarme</a>
+            </div>
+            <div class="hero-meta">
+              <span><span class="status-dot"></span> Técnico en Programación Avanzada · En curso</span>
+              <span>Floridablanca / Bucaramanga, Colombia</span>
+            </div>
           </div>
         </div>
-        <img src="images/foto-perfil.webp" alt="Foto de Alejandro Camacho Becerra" class="hero-badge" loading="lazy" width="200" height="200" />
-      </div>
-    </section>
+      </section>
 
-    <section id="sobre-mi" class="sobre-mi">
-      <div class="container two-col">
-        <div>
-          <h2 class="section-title">Sobre mí</h2>
-          <p>Soy estudiante de Desarrollo de Software con enfoque en tecnologías web. Me interesa crear soluciones que combinen buen diseño con código limpio y mantenible.</p>
-          <p>Actualmente construyendo mi base en HTML, CSS, JavaScript y Git, con miras a especializarme en desarrollo frontend.</p>
+      <section id="sobre-mi" class="sobre-mi">
+        <div class="container two-col">
+          <div>
+            <p class="eyebrow">Un poco sobre mí</p>
+            <h2 class="section-title">Sobre mí</h2>
+            <p>Soy desarrollador junior en formación, con bases en programación backend y administración de bases de datos. Trabajo principalmente con Java, Spring Boot y MySQL, y también tengo conocimientos de Python, PSeInt y desarrollo web.</p>
+            <p>He aplicado estos conocimientos en proyectos académicos de APIs REST, sistemas de gestión, persistencia de información y automatización de procesos. Me caracterizo por la disposición para aprender, la colaboración y el interés por resolver problemas de forma estructurada.</p>
+            <div class="soft-skills">
+              <span>Liderazgo</span><span>Comunicación</span><span>Colaboración</span><span>Adaptabilidad</span><span>Creatividad</span><span>Scrum</span>
+            </div>
+          </div>
+          <div class="info-list">
+            <div class="info-item"><span class="label">Perfil</span><span>Desarrollador Junior</span></div>
+            <div class="info-item"><span class="label">Enfoque</span><span>Backend y bases de datos</span></div>
+            <div class="info-item"><span class="label">Formación</span><span>Campuslands · En curso</span></div>
+            <div class="info-item"><span class="label">Inglés</span><span>Nivel B2.3</span></div>
+            <div class="info-item"><span class="label">Español</span><span>Nativo</span></div>
+            <div class="info-item"><span class="label">Metodología</span><span>Fundamentos de Scrum</span></div>
+          </div>
         </div>
-        <div class="info-list">
-          <div class="info-item"><span class="label">Nombre</span><span>Alejandro Camacho Becerra</span></div>
-          <div class="info-item"><span class="label">Área</span><span>Desarrollo de Software</span></div>
-          <div class="info-item"><span class="label">Disponibilidad</span><span>Prácticas / Freelance</span></div>
-          <div class="info-item"><span class="label">Idiomas</span><span>Español</span></div>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="habilidades" class="habilidades">
-      <div class="container">
-        <h2 class="section-title">Habilidades</h2>
-        <div class="skills-grid">
-          <div class="skill-card"><div class="icon">🌐</div><h3>HTML5</h3><p>Estructura semántica</p></div>
-          <div class="skill-card"><div class="icon">🎨</div><h3>CSS3</h3><p>Diseño responsivo</p></div>
-          <div class="skill-card"><div class="icon">⚡</div><h3>JavaScript</h3><p>Lógica e interactividad</p></div>
-          <div class="skill-card"><div class="icon">🔧</div><h3>Git & GitHub</h3><p>Control de versiones</p></div>
-          <div class="skill-card"><div class="icon">📱</div><h3>Responsive</h3><p>Cualquier dispositivo</p></div>
-          <div class="skill-card"><div class="icon">🧩</div><h3>Resolución</h3><p>Pensamiento estructurado</p></div>
+      <section id="habilidades" class="habilidades">
+        <div class="container">
+          <p class="eyebrow">Herramientas y conocimientos</p>
+          <h2 class="section-title">Tecnologías y habilidades</h2>
+          <div class="technology-groups">
+            <article class="tech-card">
+              <div class="tech-heading"><span class="tech-icon">⌘</span><div><h3>Lenguajes</h3><p>Fundamentos de programación</p></div></div>
+              <div class="tech-tags"><span>Java</span><span>Python</span><span>JavaScript</span><span>PSeInt</span></div>
+            </article>
+            <article class="tech-card">
+              <div class="tech-heading"><span class="tech-icon">⚙</span><div><h3>Backend</h3><p>Aplicaciones y servicios</p></div></div>
+              <div class="tech-tags"><span>Spring Boot</span><span>Spring Web</span><span>Spring Data JPA</span><span>Maven</span><span>JDBC</span><span>Thymeleaf</span></div>
+            </article>
+            <article class="tech-card">
+              <div class="tech-heading"><span class="tech-icon">▤</span><div><h3>Bases de datos</h3><p>Modelado y persistencia</p></div></div>
+              <div class="tech-tags"><span>MySQL</span><span>SQL</span><span>H2</span><span>Funciones y triggers</span></div>
+            </article>
+            <article class="tech-card">
+              <div class="tech-heading"><span class="tech-icon">◇</span><div><h3>Desarrollo web</h3><p>Interfaz y experiencia responsive</p></div></div>
+              <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Diseño responsive</span></div>
+            </article>
+            <article class="tech-card">
+              <div class="tech-heading"><span class="tech-icon">↗</span><div><h3>Automatización e integración</h3><p>Flujos y servicios externos</p></div></div>
+              <div class="tech-tags"><span>n8n</span><span>Discord</span><span>Google Sheets</span><span>APIs REST</span><span>JSON</span></div>
+            </article>
+            <article class="tech-card">
+              <div class="tech-heading"><span class="tech-icon">⌁</span><div><h3>Herramientas</h3><p>Desarrollo y pruebas</p></div></div>
+              <div class="tech-tags"><span>Git</span><span>GitHub</span><span>Docker</span><span>Postman</span><span>Insomnia</span><span>Swagger / OpenAPI</span></div>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="proyectos" class="proyectos">
-      <div class="container">
-        <h2 class="section-title">Proyectos</h2>
-        <div class="projects-grid">
-          <article class="project-card">
-            <span class="tag">JavaScript</span>
-            <h3>Primer Reto JavaScript</h3>
-            <p>Ejercicios y retos resueltos en JavaScript puro, practicando lógica y fundamentos del lenguaje.</p>
-            <a href="https://github.com/alejocamacho1210/Primer-Reto_JavaScript" target="_blank" class="btn-link">Ver en GitHub →</a>
-          </article>
-          <article class="project-card">
-            <span class="tag">JavaScript · API</span>
-            <h3>Actividad API Colombia</h3>
-            <p>Proyecto que consume la API de Colombia para mostrar información de departamentos y municipios.</p>
-            <a href="https://github.com/alejocamacho1210/Actividad_Api-Colombia" target="_blank" class="btn-link">Ver en GitHub →</a>
-          </article>
-          <article class="project-card">
-            <span class="tag">HTML · CSS · JS</span>
-            <h3>Hotel Rincón del Carmen</h3>
-            <p>Sitio web para un hotel, con diseño responsivo, galería y sección de reservas.</p>
-            <a href="https://github.com/alejocamacho1210/Hotel_Rincon_del_Carmen" target="_blank" class="btn-link">Ver en GitHub →</a>
-          </article>
-        </div>
-      </div>
-    </section>
+      <section id="proyectos" class="proyectos">
+        <div class="container">
+          <p class="eyebrow">Trabajo académico y práctico</p>
+          <h2 class="section-title">Proyectos destacados</h2>
+          <p class="section-intro">Una selección de proyectos en los que he practicado desarrollo backend, bases de datos, desarrollo web y automatización.</p>
 
-    <section id="contacto" class="contacto">
-      <div class="container">
-        <h2 class="section-title">Contacto</h2>
-        <p class="desc">¿Tienes un proyecto en mente o quieres conectar? Escríbeme.</p>
-        <div class="contact-list">
-          <a href="mailto:alexc6997@gmail.com" class="contact-item">
-            <span>✉️</span> alexc6997@gmail.com
-          </a>
-          <a href="https://github.com/alejocamacho1210" target="_blank" class="contact-item">
-            <span>🐙</span> github.com/alejocamacho1210
-          </a>
-          <a href="tel:+573161111442" class="contact-item">
-            <span>📱</span> +57 316 111 1442
-          </a>
+          <div class="project-category">
+            <h3 class="category-title"><span>01</span> Java y Spring Boot</h3>
+            <div class="projects-grid">
+              <article class="project-card">
+                <span class="tag">Java 21 · Spring Boot · MySQL</span>
+                <h3>CoWorkHub</h3>
+                <p>API REST y aplicación web responsive para administrar una red de coworking: sedes, salas, miembros, servicios, disponibilidad y reservas. Incluye autenticación JWT y control de acceso por roles.</p>
+                <div class="project-tech"><span>Maven</span><span>JPA</span><span>Thymeleaf</span><span>Docker</span><span>Swagger</span></div>
+                <a href="https://github.com/alejocamacho1210/Proyecto-Final-SpringBoot" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="project-card">
+                <span class="tag">Java 21 · Spring Boot</span>
+                <h3>Academia — API de estudiantes</h3>
+                <p>API REST para gestionar estudiantes mediante DTOs, validaciones y una arquitectura por capas que separa presentación, lógica de negocio y persistencia.</p>
+                <div class="project-tech"><span>Spring Data JPA</span><span>H2</span><span>MySQL</span><span>Maven</span></div>
+                <a href="https://github.com/alejocamacho1210/Actividad-Academia-DTO-SpringBoot" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="project-card">
+                <span class="tag">Spring Boot · MySQL</span>
+                <h3>CRUD de estudiantes</h3>
+                <p>API para crear, consultar, actualizar y eliminar estudiantes. Integra DTOs, validaciones, documentación OpenAPI y manejo global de excepciones.</p>
+                <div class="project-tech"><span>Spring Data JPA</span><span>Swagger</span><span>MySQL</span></div>
+                <a href="https://github.com/alejocamacho1210/CRUD-Estudiantes-Excepciones-SpringBoot" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="project-card">
+                <span class="tag">Java 17 · MySQL</span>
+                <h3>CrediYa — Sistema de cobros</h3>
+                <p>Aplicación de consola para gestionar empleados, clientes, préstamos, pagos y reportes de cartera. Cuenta con persistencia en MySQL mediante JDBC y archivos de texto.</p>
+                <div class="project-tech"><span>Maven</span><span>JDBC</span><span>MySQL</span><span>Stream API</span></div>
+                <a href="https://github.com/alejocamacho1210/Proyecto_CrediYa_AlejandroCamacho" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+          </div>
+
+          <div class="project-category">
+            <h3 class="category-title"><span>02</span> Bases de datos y SQL</h3>
+            <div class="projects-grid">
+              <article class="project-card">
+                <span class="tag">MySQL 8 · SQL</span>
+                <h3>Sistema de reservas de salones</h3>
+                <p>Modelo relacional para administrar salones, clientes, reservas y pagos, con control de disponibilidad, auditoría de precios y consultas de negocio.</p>
+                <div class="project-tech"><span>Relaciones</span><span>Funciones</span><span>Triggers</span><span>Vistas</span></div>
+                <a href="https://github.com/alejocamacho1210/Proyecto_MySQL2_AlejandroCamacho" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="project-card">
+                <span class="tag">MySQL · Modelado</span>
+                <h3>Retos y prácticas de bases de datos</h3>
+                <p>Ejercicios académicos de diseño, consultas SQL, relaciones, restricciones y organización de información en bases de datos relacionales.</p>
+                <div class="project-tech"><span>SQL</span><span>MySQL</span><span>Consultas</span></div>
+                <a href="https://github.com/alejocamacho1210/Reto_MySQL_AlejandroCamacho" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+          </div>
+
+          <div class="project-category">
+            <h3 class="category-title"><span>03</span> Automatización y desarrollo web</h3>
+            <div class="projects-grid">
+              <article class="project-card">
+                <span class="tag">n8n · Discord · Google Sheets</span>
+                <h3>TutorBot</h3>
+                <p>Sistema de automatización para gestionar solicitudes de tutorías académicas, asignar tutores según materia y disponibilidad, y mantener el historial de las solicitudes.</p>
+                <div class="project-tech"><span>Workflows</span><span>JavaScript</span><span>Google Cloud</span></div>
+                <a href="https://github.com/alejocamacho1210/Proyecto_TutorBot_AlejandroCamacho" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="project-card">
+                <span class="tag">n8n · API · Discord</span>
+                <h3>Conversor USD a COP</h3>
+                <p>Workflow programado que consulta una API de tasas de cambio, procesa el valor del dólar frente al peso colombiano y envía automáticamente el resultado a Discord.</p>
+                <div class="project-tech"><span>HTTP Request</span><span>JSON</span><span>Webhooks</span></div>
+                <a href="https://github.com/alejocamacho1210/Reto-Practico_Automatizacion-con-n8n" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="project-card">
+                <span class="tag">HTML · CSS · JavaScript</span>
+                <h3>Hotel Rincón del Carmen</h3>
+                <p>Sitio web para un hotel, desarrollado como práctica de diseño y construcción de interfaces web adaptables.</p>
+                <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                <a href="https://github.com/alejocamacho1210/Hotel_Rincon_del_Carmen" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+              <article class="project-card">
+                <span class="tag">JavaScript · API</span>
+                <h3>Actividad API Colombia</h3>
+                <p>Ejercicio de integración con una API para consultar y presentar información relacionada con departamentos y municipios de Colombia.</p>
+                <div class="project-tech"><span>JavaScript</span><span>Consumo de API</span><span>JSON</span></div>
+                <a href="https://github.com/alejocamacho1210/Actividad_Api-Colombia" target="_blank" rel="noopener noreferrer" class="btn-link">Ver repositorio <span aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+          </div>
+          <div class="all-projects-link"><a href="https://github.com/alejocamacho1210?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn outline">Explorar más repositorios en GitHub <span aria-hidden="true">↗</span></a></div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section id="formacion" class="formacion">
+        <div class="container">
+          <p class="eyebrow">Aprendizaje continuo</p>
+          <h2 class="section-title">Formación académica</h2>
+          <div class="education-grid">
+            <article class="education-card">
+              <span class="education-year">En curso</span>
+              <h3>Técnico en Programación Avanzada</h3>
+              <p class="education-place">Campuslands · Floridablanca, Santander</p>
+              <p>Formación enfocada en fundamentos de programación, desarrollo de software, bases de datos y construcción de soluciones tecnológicas.</p>
+            </article>
+            <article class="education-card">
+              <span class="education-year">2025</span>
+              <h3>Bachiller Académico</h3>
+              <p class="education-place">Colegio Adventista Libertad · Bucaramanga, Santander</p>
+              <p>Formación académica de educación media.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="contacto">
+        <div class="container">
+          <p class="eyebrow">Hablemos</p>
+          <h2 class="section-title">Contacto</h2>
+          <p class="desc">Estoy abierto a conectar, aprender y conversar sobre proyectos y oportunidades de desarrollo.</p>
+          <div class="contact-list">
+            <a href="mailto:alexc6997@gmail.com" class="contact-item"><span aria-hidden="true">✉</span> alexc6997@gmail.com</a>
+            <a href="https://github.com/alejocamacho1210" target="_blank" rel="noopener noreferrer" class="contact-item"><span aria-hidden="true">⌘</span> GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer class="footer">
       <div class="container">
-        <p>© 2026 Alejandro Camacho Becerra · Hecho con entusiasmo y código</p>
+        <p>© 2026 Alejandro Camacho Becerra · Desarrollado con HTML, CSS y JavaScript</p>
       </div>
     </footer>
 
