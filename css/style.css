@@ -421,3 +421,50 @@ section { padding: 6rem 0; }
   .hero-meta { flex-direction: column; align-items: center; }
   .tech-card, .education-card { padding: 1.2rem; }
 }
+
+
+/* Ajustes de legibilidad, etiquetas e integración móvil */
+html, body { width: 100%; max-width: 100%; }
+body { min-width: 320px; }
+main, section, .container, .hero-inner, .two-col { min-width: 0; }
+.container { width: 100%; }
+.soft-skills { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; max-width: 100%; }
+.soft-skills span {
+  display: inline-flex; align-items: center; justify-content: center;
+  white-space: normal; line-height: 1.4; text-align: center;
+  padding: 0.48rem 0.78rem; border-radius: 999px;
+  border: 1px solid rgba(155,140,255,0.25);
+  background: linear-gradient(135deg, rgba(155,140,255,0.13), rgba(108,231,224,0.06));
+  color: #e3e7fa; font-size: 0.78rem; font-weight: 600;
+}
+.tech-icon { font-size: 1.45rem; }
+.tech-tags span { display: inline-flex; align-items: center; gap: 0.3rem; line-height: 1.45; }
+.technology-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-category { min-width: 0; }
+.projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-card { min-width: 0; overflow-wrap: anywhere; }
+.project-card p { overflow-wrap: break-word; }
+.contact-list { align-items: stretch; }
+.contact-item { max-width: 100%; }
+@media (max-width: 768px) {
+  .container { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .hero, .sobre-mi, .habilidades, .proyectos, .formacion, .contacto { width: 100%; }
+  .hero { min-height: auto; padding: 7rem 0 3.5rem; }
+  .hero-inner { width: 100%; }
+  .hero-text { width: 100%; max-width: 100%; }
+  .hero-meta { align-items: center; text-align: center; }
+  .two-col { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .soft-skills { justify-content: flex-start; }
+  .info-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .technology-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .projects-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .container { padding-left: 1rem; padding-right: 1rem; }
+  .info-list, .technology-groups { grid-template-columns: minmax(0, 1fr); }
+  .soft-skills { gap: 0.5rem; }
+  .soft-skills span { font-size: 0.74rem; }
+  .tech-card { width: 100%; }
+  .project-card { width: 100%; }
+  .hero-btns .btn { width: 100%; }
+}
